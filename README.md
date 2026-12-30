@@ -1,58 +1,54 @@
-<h1>👋 Olá, eu sou Lucas Pacheco</h1>
-
-<p>
-Sou desenvolvedor de software, empreendedor e fundador da <strong>Neuraptor</strong>, uma software house voltada para soluções inovadoras com Inteligência Artificial. Minha paixão por tecnologia vai além do código: busco criar ferramentas que realmente transformam a vida das pessoas e otimizam negócios.
+<p align="center">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:06b6d4&height=200&section=header&text=Lucas%20Pacheco&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Founder%20of%20Neuraptor&descAlignY=60" />
 </p>
-
-<p>
-Atualmente, estou focado no desenvolvimento de um ecossistema integrado com <strong>ERP + CRM inteligentes</strong> e um <strong>bot com IA no WhatsApp</strong>, projetado para simplificar processos, automatizar rotinas e potencializar a produtividade de empresas.
-</p>
-
-<p>
-Gosto de trabalhar com tecnologias modernas no back-end e front-end, explorando desde linguagens como <strong>JavaScript, PHP e C#</strong> até a criação de experiências automatizadas com IA generativa.
-</p>
-
-<p>
-Aqui no meu GitHub você vai encontrar projetos que vão desde soluções web completas até ferramentas inteligentes que conectam sistemas com usuários de forma simples e eficiente. Estou sempre aberto a colaborações, ideias e desafios!
-</p>
-
----
-
-<h2>🚀 Tecnologias que uso no dia a dia</h2>
-
-### 🖥️ Front-End
-<p align="left">
-  <img alt="HTML" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img alt="CSS" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img alt="JavaScript" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img alt="Bootstrap" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" />
-  <img alt="jQuery" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" />
-</p>
-
-### ⚙️ Back-End & Banco de Dados
-<p align="left">
-  <img alt="PHP" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-  <img alt="C#" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img alt="MySQL" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-</p>
-
----
-
-<h2>📊 GitHub Stats</h2>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=C4mps41205&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+  <a href="https://www.linkedin.com/in/lucas-pacheco-4598aa22b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
+  <a href="https://portfolio-sooty-nine-54.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.neuraptor.com.br"><img alt="Neuraptor" src="https://img.shields.io/badge/Neuraptor-6366f1?style=for-the-badge" /></a>
 </p>
 
----
+## 👋 Hi there
 
-<h2>📫 Vamos conversar?</h2>
+I'm a software developer and the founder of **[Neuraptor](https://www.neuraptor.com.br)**, a software house building AI-powered solutions. I care about more than code: I want to build tools that make people's work easier and help businesses run better.
 
-Se quiser trocar uma ideia sobre tecnologia, projetos com IA, automações ou só bater um papo tech, fique à vontade para me chamar.
+## 🚀 What I'm building
 
----
+- 🧩 **An integrated ecosystem** with intelligent **ERP + CRM**
+- 🤖 **An AI-powered WhatsApp bot** to simplify processes, automate routines and boost productivity
+- ⚙️ **Modernization of business-critical systems** and APIs in my day-to-day work
 
-🔗 **Links importantes**  
-- 💼 Portfólio/Website (https://portfolio-sooty-nine-54.vercel.app/) 
-- 🧠 [Sobre a Neuraptor](#) neuraptor.com.br
+## 🧠 How I work
 
+- **AI-driven development** with agent-based workflows
+- **Software architecture** and legacy system modernization
+- **End-to-end delivery**, from database to interface
+
+## 🛠️ Tech stack
+
+**Front end**
+
+<img alt="TypeScript, JavaScript, Vue, React, jQuery, Bootstrap, HTML, CSS" src="https://skillicons.dev/icons?i=ts,js,vue,react,jquery,bootstrap,html,css" />
+
+**Back end**
+
+<img alt="C#, .NET, PHP, Laravel, Node.js" src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,nodejs" />
+
+**Data and DevOps**
+
+<img alt="PostgreSQL, MySQL, Docker, Git" src="https://skillicons.dev/icons?i=postgres,mysql,docker,git" />
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=C4mps41205&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" />
+  <img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=C4mps41205&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+## 📫 Let's talk
+
+Want to chat about tech, AI projects or automation? I'm always open to **collaborations, ideas and challenges**. Reach me on [LinkedIn](https://www.linkedin.com/in/lucas-pacheco-4598aa22b/).
+
+<p align="center">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:06b6d4&height=100&section=footer" />
+</p>
