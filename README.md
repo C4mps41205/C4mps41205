@@ -1,22 +1,21 @@
 <p align="center">
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:06b6d4&height=200&section=header&text=Lucas%20Pacheco&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Founder%20of%20Neuraptor&descAlignY=60" />
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:06b6d4&height=200&section=header&text=Lucas%20Pacheco&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=60" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucas-pacheco-4598aa22b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
   <a href="https://portfolio-sooty-nine-54.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.neuraptor.com.br"><img alt="Neuraptor" src="https://img.shields.io/badge/Neuraptor-6366f1?style=for-the-badge" /></a>
 </p>
 
 ## 👋 Hi there
 
-I'm a software developer and the founder of **[Neuraptor](https://www.neuraptor.com.br)**, a software house building AI-powered solutions. I care about more than code: I want to build tools that make people's work easier and help businesses run better.
+I'm a full stack developer who cares about more than code: I want to build tools that make people's work easier and help businesses run better.
 
-## 🚀 What I'm building
+## 🚀 What I'm doing now
 
-- 🧩 **An integrated ecosystem** with intelligent **ERP + CRM**
-- 🤖 **An AI-powered WhatsApp bot** to simplify processes, automate routines and boost productivity
-- ⚙️ **Modernization of business-critical systems** and APIs in my day-to-day work
+- ⚙️ **Modernizing business-critical systems** and APIs
+- 🔐 **Refactoring a core API** for contract registration
+- 🎓 **Studying Information Systems** at PUC Minas
 
 ## 🧠 How I work
 
